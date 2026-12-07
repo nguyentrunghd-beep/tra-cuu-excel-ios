@@ -1,0 +1,13 @@
+[project]
+name = "tracuuexcel"
+version = "0.1.0"
+description = "Tra cứu câu hỏi và đáp án từ file Excel"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=0.24.0",
+    "openpyxl>=3.1.0",
+]
+
+[tool.flet]
+org = "com.nguyentrunghd"
+product = "TraCuuExcel"
